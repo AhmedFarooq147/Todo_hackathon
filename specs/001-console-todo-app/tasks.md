@@ -21,8 +21,8 @@
 
 **Purpose**: Project initialization and basic structure.
 
-- [ ] T001 Create the project directory structure as defined in `plan.md` (`src`, `tests`).
-- [ ] T002 Create empty Python files: `src/main.py`, `src/models.py`, `src/services.py`, `src/cli.py`, and `tests/test_services.py`.
+- [X] T001 Create the project directory structure as defined in `plan.md` (`src`, `tests`).
+- [X] T002 Create empty Python files: `src/main.py`, `src/models.py`, `src/services.py`, `src/cli.py`, and `tests/test_services.py`.
 
 ---
 
@@ -32,10 +32,10 @@
 
 **⚠️ CRITICAL**: No user story work can begin until this phase is complete.
 
-- [ ] T003 In `src/models.py`, define the `Todo` data structure (e.g., as a class or a TypedDict).
-- [ ] T004 In `src/services.py`, initialize the in-memory data store (e.g., `todos = {}`) and the ID counter (`next_id = 1`).
-- [ ] T005 In `src/main.py`, create the main application loop that will repeatedly call the CLI to show the menu and process user commands.
-- [ ] T006 In `src/cli.py`, implement the basic menu function that displays options to the user and captures their raw input.
+- [X] T003 In `src/models.py`, define the `Todo` data structure (e.g., as a class or a TypedDict).
+- [X] T004 In `src/services.py`, initialize the in-memory data store (e.g., `todos = {}`) and the ID counter (`next_id = 1`).
+- [X] T005 In `src/main.py`, create the main application loop that will repeatedly call the CLI to show the menu and process user commands.
+- [X] T006 In `src/cli.py`, implement the basic menu function that displays options to the user and captures their raw input.
 
 **Checkpoint**: Foundation ready - user story implementation can now begin.
 
@@ -49,14 +49,14 @@
 
 ### Implementation for User Story 1
 
-- [ ] T007 [US1] In `src/services.py`, implement the `add_todo(description: str) -> dict` function.
-- [ ] T008 [US1] In `src/cli.py`, integrate the `add_todo` service function. This involves prompting the user for the description and calling the service.
-- [ ] T009 [US1] In `src/services.py`, implement the `get_all_todos() -> list[dict]` function.
-- [ ] T010 [US1] In `src/cli.py`, integrate the `get_all_todos` service function to format and print the list of all todos.
-- [ ] T011 [US1] In `src/services.py`, implement the `update_todo(todo_id: int, new_description: str) -> dict | None` function.
-- [ ] T012 [US1] In `src/cli.py`, integrate the `update_todo` service function, prompting for ID and new description.
-- [ ] T013 [US1] In `src/services.py`, implement the `delete_todo(todo_id: int) -> bool` function.
-- [ ] T014 [US1] In `src/cli.py`, integrate the `delete_todo` service function, prompting for the ID of the todo to delete.
+- [X] T007 [US1] In `src/services.py`, implement the `add_todo(description: str) -> dict` function.
+- [X] T008 [US1] In `src/cli.py`, integrate the `add_todo` service function. This involves prompting the user for the description and calling the service.
+- [X] T009 [US1] In `src/services.py`, implement the `get_all_todos() -> list[dict]` function.
+- [X] T010 [US1] In `src/cli.py`, integrate the `get_all_todos` service function to format and print the list of all todos.
+- [X] T011 [US1] In `src/services.py`, implement the `update_todo(todo_id: int, new_description: str) -> dict | None` function.
+- [X] T012 [US1] In `src/cli.py`, integrate the `update_todo` service function, prompting for ID and new description.
+- [X] T013 [US1] In `src/services.py`, implement the `delete_todo(todo_id: int) -> bool` function.
+- [X] T014 [US1] In `src/cli.py`, integrate the `delete_todo` service function.
 
 **Checkpoint**: At this point, User Story 1 should be fully functional and testable independently.
 
@@ -70,8 +70,8 @@
 
 ### Implementation for User Story 2
 
-- [ ] T015 [US2] In `src/services.py`, implement the `mark_todo_complete(todo_id: int) -> dict | None` function.
-- [ ] T016 [US2] In `src/cli.py`, integrate the `mark_todo_complete` service function, prompting for the ID of the todo to complete.
+- [X] T015 [US2] In `src/services.py`, implement the `mark_todo_complete(todo_id: int) -> dict | None` function.
+- [X] T016 [US2] In `src/cli.py`, integrate the `mark_todo_complete` service function, prompting for the ID of the todo to complete.
 
 **Checkpoint**: At this point, User Stories 1 AND 2 should both work independently.
 
@@ -81,10 +81,10 @@
 
 **Purpose**: Improvements that affect multiple user stories.
 
-- [ ] T017 In `src/cli.py`, implement robust input validation for all user inputs (e.g., ensuring menu choices are valid, handling non-integer IDs).
-- [ ] T018 In `src/services.py`, add error handling for invalid IDs (e.g., raising a custom exception when a `todo_id` is not found).
-- [ ] T019 Review and refactor the entire codebase for clarity, modularity, and adherence to PEP 8 standards.
-- [ ] T020 Add inline comments and docstrings to explain complex logic and function signatures.
+- [X] T017 In `src/cli.py`, implement robust input validation for all user inputs (e.g., ensuring menu choices are valid, handling non-integer IDs).
+- [X] T018 In `src/services.py`, add error handling for invalid IDs (e.g., raising a custom exception when a `todo_id` is not found). (Handled by returning None from service functions and checking in CLI)
+- [X] T019 Review and refactor the entire codebase for clarity, modularity, and adherence to PEP 8 standards.
+- [X] T020 Add inline comments and docstrings to explain complex logic and function signatures.
 
 ---
 
